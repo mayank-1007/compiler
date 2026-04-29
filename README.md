@@ -1,6 +1,4 @@
-# Compiler (Mayank)
-
-This repository contains a small C++ compiler project maintained by **Mayank**.
+# Compiler
 
 ## Build
 
